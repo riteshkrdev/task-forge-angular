@@ -12,7 +12,7 @@ import { ChangeDetectorRef } from '@angular/core';
   styleUrl: './dashboard.css',
 })
 export class Dashboard {
-  isLoading = true;
+  isLoading = false;
 
   constructor(private cdf: ChangeDetectorRef) {
     // setTimeout(() => {
